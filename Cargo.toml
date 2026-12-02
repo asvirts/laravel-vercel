@@ -7,6 +7,8 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.88"
 license = "MIT"
+repository = "https://github.com/asvirts/laravel-vercel"
+homepage = "https://github.com/asvirts/laravel-vercel"
 authors = ["laravel-vercel contributors"]
 keywords = ["vercel", "laravel", "axum", "serverless", "deploy"]
 

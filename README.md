@@ -35,8 +35,8 @@ per-invocation `AppState`, and a streamed body.
 
 ```sh
 cargo install cargo-laravel-vercel
-# before the first crates.io release, install from a checkout instead:
-cargo install --locked --path crates/cargo-laravel-vercel
+# before the first crates.io release, install from GitHub instead:
+cargo install --locked --git https://github.com/asvirts/laravel-vercel cargo-laravel-vercel
 ```
 
 ### 2. Add the entrypoint
