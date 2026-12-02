@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "curl https://sh.rustup.rs -sSf | sh -s -- -y --profile minimal && . \"$HOME/.cargo/env\" && cargo install --locked --path ../../crates/cargo-laravel-vercel",
+  "buildCommand": ". \"$HOME/.cargo/env\" && cargo laravel-vercel build"
+}
